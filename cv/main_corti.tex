@@ -1,0 +1,191 @@
+%% Martin Højland Hansen - CV tailored for Senior MLOps Engineer at Corti
+%% Compile with: pdflatex main_corti.tex
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.82, top=1.5cm, bottom=1.5cm]{geometry}
+\usepackage{import}
+\usepackage{enumitem}
+\usepackage{graphicx}
+
+% Simple round bullets
+\setlist[itemize]{label=\textbullet, leftmargin=1.5em, itemsep=2pt, parsep=0pt, topsep=2pt}
+
+\AfterPreamble{
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black!70,
+    pdftitle={Martin Højland Hansen - CV},
+}
+}
+
+\name{Martin}{Højland Hansen}
+\address{Tøndergade 15, 3. tv / 1993}{}{}
+\phone[mobile]{+45 30 58 57 72}
+\email{hojland93@gmail.com}
+
+\nopagenumbers{}
+
+\begin{document}
+
+% ============================================================
+%     CUSTOM HEADER WITH PHOTO
+% ============================================================
+
+\begin{minipage}[t]{0.70\textwidth}
+\vspace{0pt}
+{\fontsize{28}{34}\selectfont\bfseries Martin Højland Hansen}\\[8pt]
+Tøndergade 15, 3. tv / 1993\\[2pt]
++45 30 58 57 72 / \href{mailto:hojland93@gmail.com}{hojland93@gmail.com}\\[2pt]
+\href{https://www.linkedin.com/in/martin-h\%C3\%B8jland-hansen-b8024b82/}{LinkedIn} / \href{https://github.com/hojland}{GitHub}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.25\textwidth}
+\vspace{0pt}
+\raggedleft
+\includegraphics[width=\textwidth]{./photo.jpg}
+\end{minipage}
+
+\vspace{12pt}
+
+% ============================================================
+%     PROFESSIONAL PROFILE
+% ============================================================
+
+\section{Professional profile}
+
+\small{ML Platform Engineer with 7+ years of experience building and operating production ML infrastructure from scratch. Designed and scaled a GPU-enabled Kubernetes platform on GCP processing 50,000+ daily transactions with real-time classification, structured data extraction, and automated model training workflows. Deep hands-on experience with the full ML model lifecycle: training, deployment, serving, monitoring, and continuous improvement. Bridges infrastructure and ML by designing platforms where models train, deploy, and serve reliably at scale. Experienced in cross-functional collaboration and engineering leadership, having hired and grown an ML team while establishing development standards for scalable, secure delivery.}
+
+% ============================================================
+%     CORE COMPETENCIES
+% ============================================================
+
+\section{Core competencies}
+\vspace{3pt}
+
+\begin{itemize}
+\item \textbf{MLOps \& Model Lifecycle:} Production ML model deployment (quantization, ONNX, TensorRT), automated training pipelines, model governance (versioning, performance monitoring), experiment tracking (MLflow), serving (KServe, Triton Inference Server)
+\vspace{1pt}
+\item \textbf{Infrastructure \& Orchestration:} Kubernetes (GKE), Terraform IaC, Docker, Helm, Istio, Knative, GPU-enabled cluster management, autoscaling
+\vspace{1pt}
+\item \textbf{CI/CD \& Automation:} GitHub Actions pipelines, deployment standards (DNS, ingress, HTTPS, services), semantic versioning, continuous deployment
+\vspace{1pt}
+\item \textbf{Observability \& Reliability:} Prometheus, Grafana, OpenTelemetry, Jaeger, system health monitoring, incident detection and resolution
+\vspace{1pt}
+\item \textbf{Machine Learning:} PyTorch, Transformers, DeepSpeed, distributed training (Slurm, 100+ GPUs), NLP, computer vision, foundation model training
+\end{itemize}
+
+% ============================================================
+%     PROFESSIONAL EXPERIENCE
+% ============================================================
+
+\section{Professional experience}
+\vspace{3pt}
+
+\begingroup
+\textbf{Go Autonomous} \hfill \textbf{Copenhagen}\\
+\textit{Machine Learning Engineer and Chapter Lead} \hfill August 2021--2025
+\endgroup
+\vspace{4pt}
+
+\textbf{\textit{Production ML Platform \& Infrastructure (Built from Zero)}}
+\begin{itemize}
+\item Designed and built the full ML production platform from scratch: architected monolith-to-microservices migration, designed GPU-enabled Kubernetes cluster on GCP, implemented all Infrastructure-as-Code using Terraform (node pools, networking, scaling policies).
+\item Drove four years of infrastructure evolution: executed major upgrades across Istio, Knative, Prometheus+Grafana, Jaeger+OpenTelemetry, and certificate management while maintaining production ML serving on KServe and Triton Inference Server.
+\item Built CI/CD pipelines with GitHub Actions and established deployment standards (DNS, ingress, autoscaling, HTTPS). Introduced semantic versioning and changelog discipline across the engineering team.
+\item Scaled from zero to production handling 50,000+ emails/day, 75,000+ PDF pages/day, and 5,000+ images/day with horizontal autoscaling.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{\textit{ML Model Lifecycle \& Automation}}
+\begin{itemize}
+\item End-to-end ownership of production ML models with automated distributed training workflows: text classification, document table detection (computer vision), and semantic entity extraction.
+\item Built model governance workflows: versioning and automated retraining pipelines integrated with PostgreSQL, with production performance monitoring to track model quality over time.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{\textit{Engineering Leadership}}
+\begin{itemize}
+\item Hired and mentored ML engineers. Introduced development principles (clean code practices, semver, continuous deployment) that enabled the team to scale with quality.
+\item Led architectural planning and long-term technical roadmap. Championed adoption of agentic engineering tools (Claude Code) through security review.
+\end{itemize}
+
+\vspace{8pt}
+
+\begingroup
+\textbf{Yomiro (Independent Project)} \hfill \textbf{Copenhagen}\\
+\textit{Founder \& Engineer} \hfill 2026--present
+\endgroup
+\vspace{4pt}
+
+\begin{itemize}
+\item Building an agent-first IoT platform for manufacturing operations intelligence. Full-stack: FastAPI, React, Terraform, Kubernetes. Features agentic workflows with governed orchestration, computer vision, and MQTT device fleet management.
+\end{itemize}
+
+\vspace{8pt}
+
+\begingroup
+\textbf{Nuuday A/S} \hfill \textbf{Copenhagen}\\
+\textit{Machine Learning Engineer} \hfill January 2020--August 2021
+\endgroup
+\vspace{4pt}
+
+\begin{itemize}
+\item Led cloud infrastructure migration from local servers to AWS: EC2, ECS, MLflow, Jenkins, Kubernetes. All managed as Infrastructure-as-Code with Terraform and CloudFormation.
+\item Built ETL pipelines from internal and external data sources. Deployed ML models for marketing optimization (PyTorch, Scikit-learn, Transformers) with dashboards and internal tooling.
+\end{itemize}
+
+\vspace{8pt}
+
+\begingroup
+\textbf{Damvad Analytics} \hfill \textbf{Copenhagen}\\
+\textit{Data Science Consultant} \hfill September 2018--January 2020
+\endgroup
+\vspace{4pt}
+
+\begin{itemize}
+\item Product owner for lead-generation platform (FastAPI, Docker, AWS). Bridged economics and data science departments, expanding DevOps practices across the organization.
+\end{itemize}
+
+% ============================================================
+%     EDUCATION
+% ============================================================
+
+\section{Education}
+\vspace{3pt}
+
+\begingroup
+\textbf{Aarhus Universitet} \hfill \textbf{Aarhus}\\
+\textit{MSc in Quantitative Economics (Cand.Oecon.Imsqe) -- Avg. 10.7 / 12.0} \hfill 2016--2018
+\endgroup
+\vspace{2pt}
+\small{Elite education designation. Thesis: ``Deal or no deal: How much is your house worth according to ML algorithms.''}
+
+\vspace{6pt}
+
+\begingroup
+\textbf{Aarhus Universitet} \hfill \textbf{Aarhus}\\
+\textit{BSc in Economics and Management (B.Oecon) -- Avg. 9.5 / 12.0} \hfill 2013--2016
+\endgroup
+
+% ============================================================
+%     LANGUAGES & AWARDS
+% ============================================================
+
+\section{Languages}
+\vspace{1pt}
+\small{Danish (native), English (fluent), Spanish (basic).}
+
+\section{Honors}
+\vspace{1pt}
+\small{\textbf{Gefion Supercomputer Access} -- Won competitive application for NVIDIA DGX supercomputer; trained foundation model across 100+ GPUs (2024).}
+
+\section{References}
+\vspace{1pt}
+\small{Available upon request.}
+
+\end{document}

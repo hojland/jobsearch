@@ -1,0 +1,73 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cover Letter - Corti, Senior MLOps Engineer
+% Compile with: pdflatex cover_corti_mlops.tex
+% Uses same font stack as the CV (moderncv/pdflatex)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.82, top=2cm, bottom=2cm]{geometry}
+\usepackage{enumitem}
+
+\setlist[itemize]{label=\textbullet, leftmargin=1.5em, itemsep=2pt, parsep=0pt, topsep=2pt}
+
+\AfterPreamble{
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black!70,
+    pdftitle={Martin Højland Hansen - Cover Letter},
+}
+}
+
+\name{Martin}{Højland Hansen}
+\address{Tøndergade 15, 3. tv / 1993}{}{}
+\phone[mobile]{+45 30 58 57 72}
+\email{hojland93@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/martin-h\%C3\%B8jland-hansen-b8024b82/}{LinkedIn}}
+
+\nopagenumbers{}
+
+\begin{document}
+
+\makecvtitle
+
+\vspace{-20pt}
+\hfill March 25, 2026
+
+\vspace{12pt}
+
+Dear Corti hiring team,
+
+\vspace{8pt}
+
+I am applying for the Senior MLOps Engineer role. My background in building and operating production ML infrastructure aligns well with the platform your team is developing at Corti. Over the past four years at Go Autonomous, I built a similar system from scratch, and I would welcome the chance to bring that experience to a team working on something as meaningful as healthcare AI.
+
+\vspace{8pt}
+
+Corti's mission to ensure everyone has access to medical expertise resonates with me. Deploying ML models that clinicians rely on in real time, within Europe's strict data governance framework, requires exactly the kind of rigorous infrastructure work I find most rewarding. At Go Autonomous I operated ML systems at a comparable scale (50,000+ daily transactions), and that experience taught me what reliable, high-stakes ML infrastructure looks like in practice: comprehensive observability, reproducible deployments, and zero-downtime upgrades.
+
+\vspace{8pt}
+
+What I would bring to your team:
+
+\begin{itemize}
+    \item \textbf{ML platform from zero to scale:} Designed the full production ML infrastructure at Go Autonomous on GCP. Kubernetes cluster architecture, Terraform IaC, CI/CD with GitHub Actions, model serving with KServe and Triton Inference Server. Scaled to 50,000+ daily transactions.
+    \item \textbf{Model governance \& lifecycle:} Built automated training pipelines, model versioning and retraining workflows with production performance monitoring. Managed the full deployment path: quantization, ONNX, TensorRT compilation, and serving through Triton.
+    \item \textbf{Observability \& reliability:} Four years driving infrastructure evolution on a GPU-enabled Kubernetes cluster (Istio, Knative, Prometheus+Grafana, OpenTelemetry). Built the monitoring and alerting that kept production systems running.
+    \item \textbf{Cross-functional collaboration:} Hired and mentored ML engineers. Introduced development standards (semantic versioning, clean code practices, continuous deployment) that reduced deployment failures and enabled independent shipping.
+\end{itemize}
+
+\vspace{4pt}
+
+I would be glad to discuss how my experience could fit into the work your team is doing. I look forward to hearing from you.
+
+\vspace{12pt}
+
+Kind regards,\\
+Martin Højland Hansen
+
+\end{document}

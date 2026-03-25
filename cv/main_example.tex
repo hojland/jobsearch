@@ -1,111 +1,182 @@
-%% Example CV - [YOUR_NAME]
-%% Comprehensive overview of all competencies, experience, and achievements.
-%% Use as a master reference when tailoring role-specific CVs.
-%%
-%% SETUP: Run /setup to populate this with your actual information.
+%% Martin Højland Hansen - Master CV
 %% Compile with: pdflatex main_example.tex
 
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
-\moderncvcolor{blue}
+\moderncvcolor{black}
 
 \usepackage[utf8]{inputenc}
-\usepackage{hyperref}
+\usepackage[scale=0.82, top=1.5cm, bottom=1.5cm]{geometry}
+\usepackage{import}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{tikz}
+
+% Simple round bullets
+\setlist[itemize]{label=\textbullet, leftmargin=1.5em, itemsep=2pt, parsep=0pt, topsep=2pt}
+
+\AfterPreamble{
 \hypersetup{
     colorlinks=true,
-    linkcolor=blue,
-    filecolor=magenta,
-    urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
-    pdfpagemode=FullScreen,
+    linkcolor=black,
+    urlcolor=black!70,
+    pdftitle={Martin Højland Hansen - CV},
 }
-\usepackage[scale=0.80]{geometry}
-\usepackage{import}
+}
 
-% personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+% Personal data (used by banking makecvtitle but no photo support)
+\name{Martin}{Højland Hansen}
+\address{Tøndergade 15, 3. tv / 1993}{}{}
+\phone[mobile]{+45 30 58 57 72}
+\email{hojland93@gmail.com}
+
+% Remove page numbers
+\nopagenumbers{}
 
 \begin{document}
 
-\makecvtitle
-
 % ============================================================
-%     PROFILE STATEMENT
+%     CUSTOM HEADER WITH PHOTO
 % ============================================================
 
-\vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\begin{minipage}[t]{0.70\textwidth}
+\vspace{0pt}
+{\fontsize{28}{34}\selectfont\bfseries Martin Højland Hansen}\\[8pt]
+Tøndergade 15, 3. tv / 1993\\[2pt]
++45 30 58 57 72 / \href{mailto:hojland93@gmail.com}{hojland93@gmail.com}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.25\textwidth}
+\vspace{0pt}
+\raggedleft
+\includegraphics[width=\textwidth]{./photo.jpg}
+\end{minipage}
+
+\vspace{16pt}
 
 % ============================================================
-%     CORE COMPETENCIES
+%     PROFESSIONAL PROFILE
 % ============================================================
 
-\section{Core Competencies}
-\vspace{1pt}
-\begin{itemize}
+\section{Professional profile}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
-\vspace{1pt}
+\small{Built and scaled a production-grade ML platform from zero to processing 50k+ daily B2B emails, enabling fully- and semi-automated autonomous commerce workflows. Machine Learning and MLOps Engineer with a background in quantitative economics. Known for curiosity-driven exploration of new tools, models, and infrastructure practices. Experienced in designing scalable ML pipelines and production-grade systems using modern MLOps principles. Passionate about understanding business processes to identify and drive impactful technical solutions and scalable internal SOPs. Strong team player and collaborative colleague.}
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
-\vspace{1pt}
-
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
-\vspace{1pt}
-
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
-\vspace{1pt}
-
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
-
-\end{itemize}
+\vspace{4pt}
+\small{I have worked with various tools, modelling frameworks and types of data, and some of these projects can be seen through my Github handle \href{https://github.com/hojland}{hojland}.}
 
 % ============================================================
 %     PROFESSIONAL EXPERIENCE
 % ============================================================
 
-\section{Professional Experience}
-\vspace{3pt}
-\begin{itemize}
-
-% --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
-\begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \vspace{1pt}
-    \item [Achievement or responsibility 2]
-    \vspace{1pt}
-    \item [Achievement or responsibility 3]
-    \vspace{1pt}
-    \item [Achievement or responsibility 4]
-\end{itemize}}}
-
+\section{Professional experience}
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- Go Autonomous ---
+\begingroup
+\textbf{Go Autonomous} \hfill \textbf{Copenhagen}\\
+\textit{Machine Learning Engineer and Chapter Lead} \hfill August 2021--
+\endgroup
+\vspace{4pt}
+
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \vspace{1pt}
-    \item [Achievement or responsibility 2]
-    \vspace{1pt}
-    \item [Achievement or responsibility 3]
-\end{itemize}}}
+\item AI-powered autonomous commerce creates frictionless and real-time experiences for both buyers and sellers in the b2b market. By digitizing and automating core sales processes (mainly through existing channels such as email), Go Autonomous provide businesses with a platform that enables them to simplify the way they do commerce.
+\end{itemize}
 
-\vspace{3pt}
-
-% --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\vspace{4pt}
+\textbf{\textit{AI Research \& Foundation Model Development}}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \vspace{1pt}
-    \item [Achievement or responsibility 2]
-\end{itemize}}}
+\item Applied to and won and executed on the use of the Gefion supercomputer. In short, building an encoder-based b2b document model on top of a multilingual textual backbone and a SwinV2-based visual backbone fused through an attention layer in a separate pre-training step. The textual backbone is based on XLM-R in vocabulary, but trained on the FineWeb-2 dataset and with GQA, RoPE and FlashAttention-2 for efficiency. This means we can have a much longer and more flexible context window than current market-based encoder models that are also multilingual.
+\item The data gathering process itself requires knowledge of distributed computing and computing platforms (in this case Slurm), and for the training process as well efficiently scaling and debugging over 100 GPUs on several nodes in several node clusters.
+\end{itemize}
 
+\vspace{4pt}
+\textbf{\textit{Production ML Platform \& Scalable Infrastructure (Built from Zero)}}
+\begin{itemize}
+\item Designed and implemented the full ML production infrastructure from scratch. I architected the move from monolith to microservices, designed the Kubernetes cluster architecture on GCP, and implemented Infrastructure-as-Code using Terraform (node pools, networking, scaling). Set up CI/CD pipelines with GitHub Actions and designed deployment standards (DNS, ingress, autoscaling, HTTPS, services).
+\item Managed the GPU-enabled Kubernetes cluster through four years of core infrastructure evolution -- major upgrades across Istio, Knative, Prometheus+Grafana, Jaeger+OpenTelemetry, and certificate management. Also ran production services like KServe and Triton Inference Server. Solid knowledge of networking and Linux paving the way for deeper integration of our services and making the microservices architecture applicable.
+\item Scaled the platform from zero to production handling 50,000+ emails per day, 75,000+ PDF pages processed daily, and 5,000+ images per day with real-time classification and structured data extraction. Designed the system to scale horizontally with autoscaling node pools.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{\textit{Applied Machine Learning Systems}}
+\begin{itemize}
+\item End-to-end ownership of several production ML models with integrated automated distributed training workflows and storage in Postgres: text classification models for email automation, a computer vision model to detect tables, lines and columns in documents, and a multi-modular semantic entity recognition and relation extraction system for extracting generic keys, values and relations from documents.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{\textit{Engineering Leadership \& Growing the Team}}
+\begin{itemize}
+\item Hired and onboarded ML engineers as the team grew, and worked to set the standard for how we build things together. With great support from my colleagues, I introduced development principles that we still use today --- semantic versioning, changelog discipline, sound principles for software design and cooperation. The kind of stuff that seems boring but makes everything work better when you're moving fast.
+\item Contributed to the company's growth from early-stage startup to funded scale-up. Led architectural planning and long-term technical roadmap for the ML platform.
+\item Early adopter and distributor of new software internally -- most lately got Cursor and \textbf{agentic engineering} (Claude Code) through security review and spearheaded company adoption.
+\item \textbf{Tools and libraries:} Terraform, k8s, Helm, DeepSpeed and distributed computing, PyTorch and Transformers, Prometheus, Grafana, OpenTelemetry, Milvus
+\end{itemize}
+
+\vspace{8pt}
+
+% --- Nuuday ---
+\begingroup
+\textbf{Nuuday A/S} \hfill \textbf{Copenhagen}\\
+\textit{Machine Learning Engineer} \hfill January 2020--August 2021
+\endgroup
+\vspace{4pt}
+
+\begin{itemize}
+\item Nuuday is a Telco-corporation offering mobile voice, broadband, tv and entertainment, with a focus on delivering technology for the future in a way that makes sense for people.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{\textit{Cloud Infrastructure \& Platform Migration}}
+\begin{itemize}
+\item In Nuuday I was in charge of our development and production environment in AWS, as the Data Scientists migrated from local servers to cloud solutions. This includes setup and maintenance of EC2 instances, ECS cluster, MLflow server and Jenkins server, and later a migration to Kubernetes for some services. All of this through infrastructure as code using Terraform and CloudFormation.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{\textit{Applied ML \& Internal Tooling}}
+\begin{itemize}
+\item Developed and deployed ML models for marketing optimization and internal operations, improving campaign performance through better targeting (PyTorch, Scikit-learn, Transformers). Also built the internal tooling around it --- dashboards and strategy planning tools for campaigns (Grafana and Powerpoint), as well as the ETL process from internal sources and external APIs.
+\item \textbf{Tools and libraries:} PyTorch, Transformers, Grafana, k8s, GitHub Actions, AWS suite, Terraform
+\end{itemize}
+
+\vspace{8pt}
+
+% --- Damvad Analytics ---
+\begingroup
+\textbf{Damvad Analytics} \hfill \textbf{Copenhagen}\\
+\textit{Data Science Consultant} \hfill September 2018--January 2020
+\endgroup
+\vspace{4pt}
+
+\begin{itemize}
+\item Damvad Analytics is a data-oriented consultancy rooted in economic analysis and econometrics, but who has taken a leap towards delivering software with embedded models either through plug-ins or APIs through the data science department, which I was a part of.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{\textit{Bridging Economics \& Engineering}}
+\begin{itemize}
+\item In Damvad, I was the link between the economists and the data science department, and therefore I worked internally to expand the practices and good coding conduct from the DevOps environment to the rest of the organization.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{\textit{Product Ownership \& Technical Delivery}}
+\begin{itemize}
+\item I was in charge of one of our products, lead-generation for commercial property developers and rentals, from business development to technical development including a suite of APIs and dashboards.
+\item \textbf{Tools and libraries:} Docker/nginx/FastAPI, Amazon AWS suite, public APIs, microservice development
+\end{itemize}
+
+\vspace{8pt}
+
+% --- Junior Consult ---
+\begingroup
+\textbf{Junior Consult} \hfill \textbf{Aarhus}\\
+\textit{Consultant} \hfill February 2016--June 2018
+\endgroup
+\vspace{4pt}
+
+\begin{itemize}
+\item Junior Consult is a consultancy driven by bright-minded students from Aarhus University, who take care of everything from internal operations to working for external clients.
 \end{itemize}
 
 % ============================================================
@@ -113,59 +184,57 @@
 % ============================================================
 
 \section{Education}
-\vspace{1pt}
-\begin{itemize}
-
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
 \vspace{3pt}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
-}}
-
-\end{itemize}
-
-% ============================================================
-%     LANGUAGES
-% ============================================================
-
-\section{Languages}
-\vspace{1pt}
+\begingroup
+\textbf{Aarhus Universitet} \hfill \textbf{Aarhus}\\
+\textit{MSc in Quantitative Economics (Cand.Oecon.Imsqe) -- Avg. 10.7 / 12.0} \hfill Sep 2016--Sep 2018
+\endgroup
+\vspace{2pt}
+\small{In Denmark deemed one of the twelve elite university educations}
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
+\item \textbf{Interests:} Econometrics, macroeconomics and financing
+\item \textbf{Gains:} Machine learning, advanced financial econometrics
 \end{itemize}
+\small{\textbf{Thesis:} ``Deal or no deal: How much is your house worth according to machine learning algorithms''}
 
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
+\vspace{8pt}
 
-\section{Publications}
-\vspace{1pt}
+\begingroup
+\textbf{Aarhus Universitet} \hfill \textbf{Aarhus}\\
+\textit{Bachelor of Economics and Management (B.Oecon) -- Avg. 9.5 / 12.0} \hfill Aug 2013--Jun 2016
+\endgroup
+\vspace{2pt}
 \begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
+\item \textbf{Interests:} Econometrics, macroeconomics, financing, mathematics and statistics
+\item \textbf{Gains:} Complex problem solving, analytical tools, quantitative methods, academic presentations and cooperation methods
+\item \textbf{Thesis:} ``Estimation of Covariate Effects on the Duration of Danish Marriages''
 \end{itemize}
 
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
+\vspace{8pt}
 
-\section{Honors and Awards}
-\vspace{1pt}
+\begingroup
+\textbf{University of Western Australia} \hfill \textbf{Perth, Australia}\\
+\textit{Exchange student} \hfill August 2017--December 2017
+\endgroup
+\vspace{2pt}
 \begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item \textbf{Gains:} International experience, English language proficiency, Bayesian statistics and public economics
 \end{itemize}
 
 % ============================================================
-%     REFERENCES
+%     PROGRAMMING COMPETENCIES
 % ============================================================
 
-\section{References}
-\vspace{1pt}
-\begin{itemize}
-\item{Available upon request.}
-\end{itemize}
+\section{Programming competencies}
+\vspace{3pt}
+
+\small{\textbf{Main programming language:} Python}
+
+\vspace{2pt}
+\small{\textbf{Main competencies:} Machine learning, statistical modelling, NLP, productionization, DevOps, infrastructure, distributed computing}
+
+\vspace{2pt}
+\small{\textbf{Core tools:} Python, Terraform, k8s, Transformers, PyTorch, AWS or GCP}
 
 \end{document}

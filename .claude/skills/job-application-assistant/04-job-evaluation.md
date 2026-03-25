@@ -1,7 +1,5 @@
 # Job Evaluation Framework
 
-<!-- SETUP: Skill match areas and career goals are personalized by running /setup -->
-
 ## Scoring Dimensions
 
 Evaluate each job posting against these five dimensions:
@@ -16,9 +14,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Python, PyTorch, Transformers, Kubernetes, Terraform, MLOps, distributed computing (DeepSpeed, Slurm), NLP, computer vision, foundation model training, CI/CD, GCP, AWS
+**Moderate match areas:** FastAPI, React, PostgreSQL, Milvus, MQTT, IoT, Grafana/Prometheus observability, agentic engineering, econometrics/statistical modelling
+**Weak match areas:** Java/JVM ecosystem, Rust, Go, frontend-heavy roles, mobile development, pure data engineering (Spark/Hadoop), classical software engineering without ML
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -30,9 +28,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** ML platform engineering, production ML systems, foundation model training, document understanding, B2B automation, team leadership, infrastructure from zero
+**Moderate:** IoT/manufacturing (Yomiro), marketing analytics, quantitative economics, full-stack product development
+**Entry-level:** Pure research roles (no PhD), management consulting, enterprise sales engineering
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -47,9 +45,9 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Within Copenhagen: PASS
+- Remote with occasional Copenhagen office: PASS
+- Requires relocation outside Copenhagen: FAIL (deal-breaker)
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -63,19 +61,20 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Senior/Staff ML Engineer or ML Researcher role with hands-on technical work
+- Chapter Lead / Tech Lead combining IC work with team leadership
+- Work in sports tech, camera/vision, medicine/healthtech, or similar exciting domains
+- Continue developing expertise in agentic engineering, CV, NLP, and platform engineering
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: Building from zero, training models, designing infrastructure, mentoring engineers, exploring new tools and frameworks, solving hard technical problems
+- Tasks that drain: Pure maintenance, excessive meetings, bureaucratic processes, unclear direction, work with no ML component
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Currently self-employed building Yomiro — seeking stable income with 73k-90k DKK/month range
+- **Flexibility**: Copenhagen-based, values work-life balance
+- **Professional development**: Wants to grow into staff/principal-level ML roles or technical leadership
 
 ### 6. Salary Benchmark (Optional)
 
